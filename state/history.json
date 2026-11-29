@@ -83,7 +83,9 @@
     "respite care in Leeds",
     "alternative to a care home",
     "live-in care in Leeds",
-    "home care jobs"
+    "home care jobs",
+    "respite care in Leeds",
+    "home help for the elderly"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -113,7 +115,8 @@
     "recruitment-difference-choice__carer-phone-chat.jpg",
     "choice-difference__smiling-man-cutout.png",
     "education-choice__memory-card-game.jpg",
-    "choice-difference-live_in__companion-card-game.jpg"
+    "choice-difference-live_in__companion-card-game.jpg",
+    "choice-education__daughter-phone.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -159,7 +162,8 @@
     "2026-11-25 education -> facebook, instagram",
     "2026-11-26 choice -> google, facebook, instagram",
     "2026-11-27 live_in -> google, facebook, instagram",
-    "2026-11-28 recruitment -> facebook, instagram"
+    "2026-11-28 recruitment -> facebook, instagram",
+    "2026-11-29 choice -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -205,7 +209,8 @@
     "education",
     "choice",
     "live_in",
-    "recruitment"
+    "recruitment",
+    "choice"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -257,6 +262,7 @@
     "tips",
     "photo_corner",
     "photo_house_big",
-    "tips"
+    "tips",
+    "photo_house"
   ]
 }
