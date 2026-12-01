@@ -87,7 +87,9 @@
     "respite care in Leeds",
     "home help for the elderly",
     "elderly care at home",
-    "home care agency in Leeds"
+    "home care agency in Leeds",
+    "home help for the elderly",
+    "care after a hospital stay"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -167,7 +169,8 @@
     "2026-11-27 live_in -> google, facebook, instagram",
     "2026-11-28 recruitment -> facebook, instagram",
     "2026-11-29 choice -> google, facebook, instagram",
-    "2026-11-30 difference -> google, facebook, instagram"
+    "2026-11-30 difference -> google, facebook, instagram",
+    "2026-12-01 choice -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -215,7 +218,8 @@
     "live_in",
     "recruitment",
     "choice",
-    "difference"
+    "difference",
+    "choice"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -269,6 +273,7 @@
     "photo_house_big",
     "tips",
     "photo_house",
-    "photo_corner"
+    "photo_corner",
+    "stat"
   ]
 }
