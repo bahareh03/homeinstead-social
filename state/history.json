@@ -89,7 +89,9 @@
     "elderly care at home",
     "home care agency in Leeds",
     "home help for the elderly",
-    "care after a hospital stay"
+    "care after a hospital stay",
+    "dementia care in Leeds",
+    "Alzheimer's support at home"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -170,7 +172,8 @@
     "2026-11-28 recruitment -> facebook, instagram",
     "2026-11-29 choice -> google, facebook, instagram",
     "2026-11-30 difference -> google, facebook, instagram",
-    "2026-12-01 choice -> google, facebook, instagram"
+    "2026-12-01 choice -> google, facebook, instagram",
+    "2026-12-02 education -> facebook, instagram"
   ],
   "types": [
     "choice",
@@ -219,7 +222,8 @@
     "recruitment",
     "choice",
     "difference",
-    "choice"
+    "choice",
+    "education"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -274,6 +278,7 @@
     "tips",
     "photo_house",
     "photo_corner",
-    "stat"
+    "stat",
+    "tips"
   ]
 }
