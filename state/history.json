@@ -95,7 +95,8 @@
     "care after a hospital stay",
     "personal care at home",
     "live-in care in Leeds",
-    "24-hour care at home"
+    "24-hour care at home",
+    "care jobs in Leeds"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -129,7 +130,8 @@
     "choice-education__daughter-phone.jpg",
     "difference-choice__family-kitchen.jpg",
     "recruitment-choice-difference__garden-companion.jpg",
-    "live_in-choice-difference__daughter-dad-sofa.jpg"
+    "live_in-choice-difference__daughter-dad-sofa.jpg",
+    "recruitment-choice-difference__laughing-together.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -181,7 +183,8 @@
     "2026-12-01 choice -> google, facebook, instagram",
     "2026-12-02 education -> facebook, instagram",
     "2026-12-03 choice -> google, facebook, instagram",
-    "2026-12-04 live_in -> google, facebook, instagram"
+    "2026-12-04 live_in -> google, facebook, instagram",
+    "2026-12-05 recruitment -> facebook, instagram"
   ],
   "types": [
     "choice",
@@ -233,7 +236,8 @@
     "choice",
     "education",
     "choice",
-    "live_in"
+    "live_in",
+    "recruitment"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -291,6 +295,7 @@
     "stat",
     "tips",
     "photo_corner",
-    "photo_house"
+    "photo_house",
+    "photo_house_big"
   ]
 }
