@@ -96,7 +96,9 @@
     "personal care at home",
     "live-in care in Leeds",
     "24-hour care at home",
-    "care jobs in Leeds"
+    "care jobs in Leeds",
+    "personal care at home",
+    "companionship care"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -184,7 +186,8 @@
     "2026-12-02 education -> facebook, instagram",
     "2026-12-03 choice -> google, facebook, instagram",
     "2026-12-04 live_in -> google, facebook, instagram",
-    "2026-12-05 recruitment -> facebook, instagram"
+    "2026-12-05 recruitment -> facebook, instagram",
+    "2026-12-06 choice -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -237,7 +240,8 @@
     "education",
     "choice",
     "live_in",
-    "recruitment"
+    "recruitment",
+    "choice"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -296,6 +300,7 @@
     "tips",
     "photo_corner",
     "photo_house",
-    "photo_house_big"
+    "photo_house_big",
+    "text"
   ]
 }
