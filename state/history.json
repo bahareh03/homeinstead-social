@@ -98,7 +98,9 @@
     "24-hour care at home",
     "care jobs in Leeds",
     "personal care at home",
-    "companionship care"
+    "companionship care",
+    "home care agency in Leeds",
+    "home care in Leeds"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -133,7 +135,8 @@
     "difference-choice__family-kitchen.jpg",
     "recruitment-choice-difference__garden-companion.jpg",
     "live_in-choice-difference__daughter-dad-sofa.jpg",
-    "recruitment-choice-difference__laughing-together.jpg"
+    "recruitment-choice-difference__laughing-together.jpg",
+    "choice-difference-recruitment__trips-out.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -187,7 +190,8 @@
     "2026-12-03 choice -> google, facebook, instagram",
     "2026-12-04 live_in -> google, facebook, instagram",
     "2026-12-05 recruitment -> facebook, instagram",
-    "2026-12-06 choice -> google, facebook, instagram"
+    "2026-12-06 choice -> google, facebook, instagram",
+    "2026-12-07 difference -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -241,7 +245,8 @@
     "choice",
     "live_in",
     "recruitment",
-    "choice"
+    "choice",
+    "difference"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -301,6 +306,7 @@
     "photo_corner",
     "photo_house",
     "photo_house_big",
-    "text"
+    "text",
+    "photo_corner"
   ]
 }
