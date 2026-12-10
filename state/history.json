@@ -104,7 +104,9 @@
     "companionship care",
     "respite care in Leeds",
     "Alzheimer's support at home",
-    "elderly care at home"
+    "elderly care at home",
+    "respite care in Leeds",
+    "home help for the elderly"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -141,7 +143,8 @@
     "live_in-choice-difference__daughter-dad-sofa.jpg",
     "recruitment-choice-difference__laughing-together.jpg",
     "choice-difference-recruitment__trips-out.jpg",
-    "education-choice__puzzles-together.jpg"
+    "education-choice__puzzles-together.jpg",
+    "difference-choice-live_in__family-sofa.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -198,7 +201,8 @@
     "2026-12-06 choice -> google, facebook, instagram",
     "2026-12-07 difference -> google, facebook, instagram",
     "2026-12-08 choice -> google, facebook, instagram",
-    "2026-12-09 education -> facebook, instagram"
+    "2026-12-09 education -> facebook, instagram",
+    "2026-12-10 choice -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -255,7 +259,8 @@
     "choice",
     "difference",
     "choice",
-    "education"
+    "education",
+    "choice"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -318,6 +323,7 @@
     "text",
     "photo_corner",
     "photo_house",
-    "text"
+    "text",
+    "photo_corner"
   ]
 }
