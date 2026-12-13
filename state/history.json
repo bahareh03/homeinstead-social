@@ -109,7 +109,9 @@
     "home help for the elderly",
     "24-hour care at home",
     "alternative to a care home",
-    "carer jobs Leeds"
+    "carer jobs Leeds",
+    "home help for the elderly",
+    "care after a hospital stay"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -149,7 +151,8 @@
     "education-choice__puzzles-together.jpg",
     "difference-choice-live_in__family-sofa.jpg",
     "live_in-education__bedtime-care.jpg",
-    "education-recruitment__personal-care-toothbrush.jpg"
+    "education-recruitment__personal-care-toothbrush.jpg",
+    "recruitment-difference-choice__carer-phone-chat.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -209,7 +212,8 @@
     "2026-12-09 education -> facebook, instagram",
     "2026-12-10 choice -> google, facebook, instagram",
     "2026-12-11 live_in -> google, facebook, instagram",
-    "2026-12-12 recruitment -> facebook, instagram"
+    "2026-12-12 recruitment -> facebook, instagram",
+    "2026-12-13 choice -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -269,7 +273,8 @@
     "education",
     "choice",
     "live_in",
-    "recruitment"
+    "recruitment",
+    "choice"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -335,6 +340,7 @@
     "text",
     "photo_corner",
     "photo_house",
-    "photo_house_big"
+    "photo_house_big",
+    "photo_corner"
   ]
 }
