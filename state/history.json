@@ -115,7 +115,9 @@
     "home care in Leeds",
     "domiciliary care in Leeds",
     "care after a hospital stay",
-    "personal care at home"
+    "personal care at home",
+    "personal care at home",
+    "companionship care"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -158,7 +160,8 @@
     "education-recruitment__personal-care-toothbrush.jpg",
     "recruitment-difference-choice__carer-phone-chat.jpg",
     "recruitment-live_in-difference__morning-support.jpg",
-    "choice-difference__smiling-man-cutout.png"
+    "choice-difference__smiling-man-cutout.png",
+    "choice-education__daughter-phone.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -221,7 +224,8 @@
     "2026-12-12 recruitment -> facebook, instagram",
     "2026-12-13 choice -> google, facebook, instagram",
     "2026-12-14 difference -> google, facebook, instagram",
-    "2026-12-15 choice -> google, facebook, instagram"
+    "2026-12-15 choice -> google, facebook, instagram",
+    "2026-12-17 choice -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -284,6 +288,7 @@
     "recruitment",
     "choice",
     "difference",
+    "choice",
     "choice"
   ],
   "franchisor": [
@@ -353,6 +358,7 @@
     "photo_house_big",
     "photo_corner",
     "photo_house",
-    "cutout"
+    "cutout",
+    "photo_house"
   ]
 }
