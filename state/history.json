@@ -117,7 +117,9 @@
     "care after a hospital stay",
     "personal care at home",
     "personal care at home",
-    "companionship care"
+    "companionship care",
+    "alternative to a care home",
+    "live-in care in Leeds"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -161,7 +163,8 @@
     "recruitment-difference-choice__carer-phone-chat.jpg",
     "recruitment-live_in-difference__morning-support.jpg",
     "choice-difference__smiling-man-cutout.png",
-    "choice-education__daughter-phone.jpg"
+    "choice-education__daughter-phone.jpg",
+    "difference-choice-live_in__family-sofa.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -225,7 +228,8 @@
     "2026-12-13 choice -> google, facebook, instagram",
     "2026-12-14 difference -> google, facebook, instagram",
     "2026-12-15 choice -> google, facebook, instagram",
-    "2026-12-17 choice -> google, facebook, instagram"
+    "2026-12-17 choice -> google, facebook, instagram",
+    "2026-12-18 live_in -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -289,7 +293,8 @@
     "choice",
     "difference",
     "choice",
-    "choice"
+    "choice",
+    "live_in"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -359,6 +364,7 @@
     "photo_corner",
     "photo_house",
     "cutout",
-    "photo_house"
+    "photo_house",
+    "photo_corner"
   ]
 }
