@@ -317,8 +317,9 @@ def main():
         body = re.sub(r"\n{3,}", "\n\n", body)
         kws = [k for k in dict.fromkeys(pick_keywords("franchisor") + pick_keywords("difference"))][:2]
         keywords = kws
-        body += (f"\n\n💚 {B['name']}: {kws[0]} that's never rushed, with visits of at least an hour "
-                 f"and the same familiar care professional. Looking for {kws[1]} in {area}? Get in touch.")
+        if "greeting" not in (item or {}).get("key", ""):   # no sales line on Christmas/New Year greetings
+            body += (f"\n\n💚 {B['name']}: {kws[0]} that's never rushed, with visits of at least an hour "
+                     f"and the same familiar care professional. Looking for {kws[1]} in {area}? Get in touch.")
     body += f"\n\n📞 {B['phone']}\n✉️ {B['email']}\n🌐 {B['website_short']}"
     ig = limit_hashtags(strip_links_for_instagram(body), 5)
     fb = limit_hashtags(body, 3)
@@ -328,7 +329,8 @@ def main():
             "facebook": (fb + "\n\n" + " ".join(filter(None, [lead_tag, hashtags(ptype, topic, 2, fb)]))).strip(),
             # Google posts must NOT contain phone numbers, emails or links in the text (content policy);
             # the CALL button carries the number instead.
-            "google": google_seo(clean_for_google(text["google"]), ptype, keywords, area),
+            "google": (clean_for_google(text["google"]) if "greeting" in (item or {}).get("key", "")
+                       else google_seo(clean_for_google(text["google"]), ptype, keywords, area)),
             "google_ok": ptype in CFG["google_post_types"],
             "image_url": image_url, "google_image_url": google_image_url, "photo": photo.name if photo else None,
             "franchisor_key": item["key"] if item else None, "gaps": KW["gaps"][:10]}
