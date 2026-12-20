@@ -120,7 +120,9 @@
     "companionship care",
     "alternative to a care home",
     "live-in care in Leeds",
-    "home care jobs"
+    "home care jobs",
+    "companionship care",
+    "respite care in Leeds"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -166,7 +168,8 @@
     "choice-difference__smiling-man-cutout.png",
     "choice-education__daughter-phone.jpg",
     "difference-choice-live_in__family-sofa.jpg",
-    "recruitment-choice-difference__garden-companion.jpg"
+    "recruitment-choice-difference__garden-companion.jpg",
+    "education-choice__memory-card-game.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -232,7 +235,8 @@
     "2026-12-15 choice -> google, facebook, instagram",
     "2026-12-17 choice -> google, facebook, instagram",
     "2026-12-18 live_in -> google, facebook, instagram",
-    "2026-12-19 recruitment -> facebook, instagram"
+    "2026-12-19 recruitment -> facebook, instagram",
+    "2026-12-20 choice -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -298,7 +302,8 @@
     "choice",
     "choice",
     "live_in",
-    "recruitment"
+    "recruitment",
+    "choice"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -370,6 +375,7 @@
     "cutout",
     "photo_house",
     "photo_corner",
-    "photo_house_big"
+    "photo_house_big",
+    "photo_house"
   ]
 }
