@@ -122,7 +122,9 @@
     "live-in care in Leeds",
     "home care jobs",
     "companionship care",
-    "respite care in Leeds"
+    "respite care in Leeds",
+    "domiciliary care in Leeds",
+    "elderly care at home"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -236,7 +238,8 @@
     "2026-12-17 choice -> google, facebook, instagram",
     "2026-12-18 live_in -> google, facebook, instagram",
     "2026-12-19 recruitment -> facebook, instagram",
-    "2026-12-20 choice -> google, facebook, instagram"
+    "2026-12-20 choice -> google, facebook, instagram",
+    "2026-12-21 difference -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -303,7 +306,8 @@
     "choice",
     "live_in",
     "recruitment",
-    "choice"
+    "choice",
+    "difference"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -376,6 +380,7 @@
     "photo_house",
     "photo_corner",
     "photo_house_big",
-    "photo_house"
+    "photo_house",
+    "text"
   ]
 }
