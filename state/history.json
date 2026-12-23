@@ -128,7 +128,9 @@
     "respite care in Leeds",
     "home help for the elderly",
     "home care in Leeds",
-    "elderly care at home"
+    "elderly care at home",
+    "elderly care at home",
+    "dementia care in Leeds"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -246,7 +248,8 @@
     "2026-12-20 choice -> google, facebook, instagram",
     "2026-12-21 difference -> google, facebook, instagram",
     "2026-12-22 choice -> google, facebook, instagram",
-    "2026-12-23 franchisor -> google, facebook, instagram"
+    "2026-12-23 franchisor -> google, facebook, instagram",
+    "2026-12-23 education -> facebook, instagram"
   ],
   "types": [
     "choice",
@@ -316,7 +319,8 @@
     "choice",
     "difference",
     "choice",
-    "franchisor"
+    "franchisor",
+    "education"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -393,6 +397,7 @@
     "photo_house",
     "text",
     "photo_corner",
-    "franchisor image"
+    "franchisor image",
+    "text"
   ]
 }
