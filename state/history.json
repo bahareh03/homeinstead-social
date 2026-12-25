@@ -132,7 +132,9 @@
     "elderly care at home",
     "dementia care in Leeds",
     "home help for the elderly",
-    "care after a hospital stay"
+    "care after a hospital stay",
+    "live-in care in Leeds",
+    "24-hour care at home"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -181,7 +183,8 @@
     "recruitment-choice-difference__garden-companion.jpg",
     "education-choice__memory-card-game.jpg",
     "choice-difference-recruitment__trips-out.jpg",
-    "difference-choice__family-kitchen.jpg"
+    "difference-choice__family-kitchen.jpg",
+    "live_in-education__bedtime-care.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -253,7 +256,8 @@
     "2026-12-22 choice -> google, facebook, instagram",
     "2026-12-23 franchisor -> google, facebook, instagram",
     "2026-12-23 education -> facebook, instagram",
-    "2026-12-24 choice -> google, facebook, instagram"
+    "2026-12-24 choice -> google, facebook, instagram",
+    "2026-12-25 live_in -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -325,7 +329,8 @@
     "choice",
     "franchisor",
     "education",
-    "choice"
+    "choice",
+    "live_in"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -404,6 +409,7 @@
     "photo_corner",
     "franchisor image",
     "text",
-    "photo_corner"
+    "photo_corner",
+    "photo_house"
   ]
 }
