@@ -134,7 +134,8 @@
     "home help for the elderly",
     "care after a hospital stay",
     "live-in care in Leeds",
-    "24-hour care at home"
+    "24-hour care at home",
+    "care jobs in Leeds"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -184,7 +185,8 @@
     "education-choice__memory-card-game.jpg",
     "choice-difference-recruitment__trips-out.jpg",
     "difference-choice__family-kitchen.jpg",
-    "live_in-education__bedtime-care.jpg"
+    "live_in-education__bedtime-care.jpg",
+    "recruitment-choice-difference__laughing-together.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -257,7 +259,8 @@
     "2026-12-23 franchisor -> google, facebook, instagram",
     "2026-12-23 education -> facebook, instagram",
     "2026-12-24 choice -> google, facebook, instagram",
-    "2026-12-25 live_in -> google, facebook, instagram"
+    "2026-12-25 live_in -> google, facebook, instagram",
+    "2026-12-26 recruitment -> facebook, instagram"
   ],
   "types": [
     "choice",
@@ -330,7 +333,8 @@
     "franchisor",
     "education",
     "choice",
-    "live_in"
+    "live_in",
+    "recruitment"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -410,6 +414,7 @@
     "franchisor image",
     "text",
     "photo_corner",
-    "photo_house"
+    "photo_house",
+    "photo_house_big"
   ]
 }
