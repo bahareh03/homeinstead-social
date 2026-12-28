@@ -137,7 +137,9 @@
     "24-hour care at home",
     "care jobs in Leeds",
     "care after a hospital stay",
-    "personal care at home"
+    "personal care at home",
+    "home care in Leeds",
+    "elderly care at home"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -264,7 +266,8 @@
     "2026-12-24 choice -> google, facebook, instagram",
     "2026-12-25 live_in -> google, facebook, instagram",
     "2026-12-26 recruitment -> facebook, instagram",
-    "2026-12-27 choice -> google, facebook, instagram"
+    "2026-12-27 choice -> google, facebook, instagram",
+    "2026-12-28 franchisor -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -339,14 +342,16 @@
     "choice",
     "live_in",
     "recruitment",
-    "choice"
+    "choice",
+    "franchisor"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
     "2026-10/October_Local_Social_Media_Plan/13th October",
     "2026-10/October_Local_Social_Media_Plan/31st October",
     "2026-11/24-homecare-review.txt",
-    "2026-12/23-family-carers-leisure.jpg"
+    "2026-12/23-family-carers-leisure.jpg",
+    "2026-12/28-live-in-care.jpg"
   ],
   "layouts": [
     "photo_house",
@@ -421,6 +426,7 @@
     "photo_corner",
     "photo_house",
     "photo_house_big",
-    "photo_house"
+    "photo_house",
+    "franchisor image"
   ]
 }
