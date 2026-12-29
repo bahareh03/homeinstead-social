@@ -141,7 +141,9 @@
     "home care in Leeds",
     "elderly care at home",
     "elderly care at home",
-    "home care agency in Leeds"
+    "home care agency in Leeds",
+    "personal care at home",
+    "companionship care"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -271,7 +273,8 @@
     "2026-12-26 recruitment -> facebook, instagram",
     "2026-12-27 choice -> google, facebook, instagram",
     "2026-12-28 franchisor -> google, facebook, instagram",
-    "2026-12-28 difference -> google, facebook, instagram"
+    "2026-12-28 difference -> google, facebook, instagram",
+    "2026-12-29 choice -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -348,7 +351,8 @@
     "recruitment",
     "choice",
     "franchisor",
-    "difference"
+    "difference",
+    "choice"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -433,6 +437,7 @@
     "photo_house_big",
     "photo_house",
     "franchisor image",
-    "photo_house"
+    "photo_house",
+    "text"
   ]
 }
