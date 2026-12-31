@@ -147,7 +147,9 @@
     "home care in Leeds",
     "home care agency in Leeds",
     "dementia care in Leeds",
-    "Alzheimer's support at home"
+    "Alzheimer's support at home",
+    "companionship care",
+    "respite care in Leeds"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -200,7 +202,8 @@
     "live_in-education__bedtime-care.jpg",
     "recruitment-choice-difference__laughing-together.jpg",
     "education-choice__puzzles-together.jpg",
-    "choice-difference-live_in__companion-card-game.jpg"
+    "choice-difference-live_in__companion-card-game.jpg",
+    "recruitment-difference-choice__carer-phone-chat.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -280,7 +283,8 @@
     "2026-12-28 difference -> google, facebook, instagram",
     "2026-12-29 choice -> google, facebook, instagram",
     "2026-12-30 franchisor -> google, facebook, instagram",
-    "2026-12-30 education -> facebook, instagram"
+    "2026-12-30 education -> facebook, instagram",
+    "2026-12-31 choice -> google, facebook, instagram"
   ],
   "types": [
     "choice",
@@ -360,7 +364,8 @@
     "difference",
     "choice",
     "franchisor",
-    "education"
+    "education",
+    "choice"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -449,6 +454,7 @@
     "photo_house",
     "text",
     "franchisor image",
-    "text"
+    "text",
+    "photo_corner"
   ]
 }
