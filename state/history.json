@@ -153,7 +153,8 @@
     "home care in Leeds",
     "home care agency in Leeds",
     "24-hour care at home",
-    "alternative to a care home"
+    "alternative to a care home",
+    "carer jobs Leeds"
   ],
   "media": [
     "education-choice__puzzles-together.jpg",
@@ -208,7 +209,8 @@
     "education-choice__puzzles-together.jpg",
     "choice-difference-live_in__companion-card-game.jpg",
     "recruitment-difference-choice__carer-phone-chat.jpg",
-    "recruitment-live_in-difference__morning-support.jpg"
+    "recruitment-live_in-difference__morning-support.jpg",
+    "recruitment-choice-difference__garden-companion.jpg"
   ],
   "published": [
     "2026-10-18 choice -> google, facebook, instagram",
@@ -291,7 +293,8 @@
     "2026-12-30 education -> facebook, instagram",
     "2026-12-31 choice -> google, facebook, instagram",
     "2027-01-01 franchisor -> google, facebook, instagram",
-    "2027-01-01 live_in -> google, facebook, instagram"
+    "2027-01-01 live_in -> google, facebook, instagram",
+    "2027-01-02 recruitment -> facebook, instagram"
   ],
   "types": [
     "choice",
@@ -374,7 +377,8 @@
     "education",
     "choice",
     "franchisor",
-    "live_in"
+    "live_in",
+    "recruitment"
   ],
   "franchisor": [
     "2026-10/October_Local_Social_Media_Plan/20th October",
@@ -467,6 +471,7 @@
     "text",
     "photo_corner",
     "franchisor image",
-    "photo_house_big"
+    "photo_house_big",
+    "photo_house"
   ]
 }
